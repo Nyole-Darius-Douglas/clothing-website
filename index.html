@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Darius Fashion Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Darius Fashion Store</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero-banner">
+  <div class="hero-content">
+    <h1>Step Into Style</h1>
+    <p>Discover the latest fashion trends at Darius Fashion Store</p>
+    <a href="products.html" class="btn-hero">Shop Now</a>
+  </div>
+</section>
+
+</header>
+
+<!-- Hero Slideshow -->
+<section class="hero">
+  <div class="slideshow-container">
+    <img class="slides" src="images/clothes1.jpg">
+    <img src="images/ginger-woman-with-blue-dress.jpg" width="300">
+    <img class="slides" src="images/clothes2.jpg">
+    <img src="images/medium-shot-man-repairing-fashion-goods.jpg" width="300">
+    <img class="slides" src="images/clothes3.jpg">
+    <img src="images/woman-orange-oversized-jacket-street-style-apparel-full-body.jpg" width="300">
+  </div>
+</section>
+
+<!-- Featured Products -->
+<section class="products">
+<h2>Featured Products</h2>
+<div class="product-grid">
+<div class="product-card">
+<img src="images/clothes1.jpg">
+<img src="images/yasu-shots-_y6hMz1pJC0-unsplash.jpg" width="300">
+<h4>Classic Shirt</h4>
+<p>$20</p>
+<button onclick="alert('Added Classic Shirt to cart!')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/clothes2.jpg">
+<img src="images/woman-orange-oversized-jacket-street-style-apparel-full-body.jpg" width="300">
+<h4>Fashion Jacket</h4>
+<p>$50</p>
+<button onclick="alert('Added Fashion Jacket to cart!')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/clothes3.jpg">
+<img src="images/stocksnap-skinny-2593347.jpg" width="300">
+<h4>Casual Trousers</h4>
+<p>$35</p>
+<button onclick="alert('Added Casual Trousers to cart!')">Add to Cart</button>
+</div>
+</div>
+</section>
+
+<!-- Video Section -->
+<section class="video">
+<h2>Fashion Showcase</h2>
+<video controls>
+<source src="videos/" type="video/mp4">
+<source src="videos/WhatsApp Video 2025-11-15 at 10.54.38 PM (1).mp4" type="video/mp4"
+</video>
+</section>
+
+<footer>
+<p>© 2026 Darius Fashion Store</p>
+</footer>
+
+<script>
+// Slideshow Script
+let slideIndex = 0;
+showSlides();
+function showSlides() {
+  let slides = document.getElementsByClassName("slides");
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  slides[slideIndex-1].style.display = "block";  
+  setTimeout(showSlides, 3000);
+}
+</script>
+
+</body>
+</html>
